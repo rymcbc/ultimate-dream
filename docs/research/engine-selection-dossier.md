@@ -139,7 +139,7 @@
 - **Lowest contributor friction**: 1.5 GB install, runs on integrated graphics, GDScript learnable in days, no license activation, no seat fees, no royalties.
 - **Windows-first CI works out of the box**: the `--headless` flag works on `windows-latest` GitHub Actions runners; export templates download once (1.28 GB) and cache.
 - **Asset pipeline matches the brief**: Blender `.blend` direct import (transparent glTF export), GLB/glTF first-class, FBX via optional tool (glTF recommended).
-- **Proven in similar scope**: The Harlow Tapes (Godot 4.7.2, 2-player co-op 3D detective) already uses this stack — Phase 0/1 complete, Phase 2 in progress.
+- **Proven in similar scope**: The reference project (Godot 4.7.2, 2-player co-op 3D detective) already uses this stack — Phase 0/1 complete, Phase 2 in progress.
 
 **Honest failure mode:**
 
@@ -174,7 +174,7 @@ body:
         **Why Godot:**
         - Sole candidate passing all 7 hard criteria (OSI MIT license, headless CI Linux+Windows, free non-commercial, accessible GDScript, Blender/FBX/GLB pipeline, documented CI→artifact).
         - Contributor cost: ~1.5 GB install, runs on integrated graphics, incremental builds in seconds, GDScript learnable in days.
-        - Already validated by sister project (The Harlow Tapes) at same Godot version.
+        - Already validated by sister project (The reference project) at same Godot version.
 
         **Reversibility:** **Reversible with effort.** Engine choice is architectural; switching later requires rewriting gameplay code, asset pipeline, and CI. However, Godot's MIT license imposes no lock-in — the project owns all its code and assets. A future pivot would be a deliberate rewrite, not a license trap.
 
